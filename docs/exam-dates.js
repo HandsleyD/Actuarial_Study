@@ -8,29 +8,9 @@
 // sessions. Papers are matched to a subject by their first three characters,
 // so "CM1A" and "CP1 paper 2" belong to CM1 and CP1.
 const EXAM_DATES = {
-  updated: "2026-09-23",
+  updated: "2026-12-15",
   source: "https://actuaries.org.uk/qualify/my-exams/key-dates/",
   sessions: [
-    {
-      name: "September 2026",
-      deadlines: [
-        { date: "2026-06-22", label: "Last day to apply for membership or reinstate lapsed membership" },
-        { date: "2026-07-13", label: "Exam entry opens" },
-        { date: "2026-07-24", label: "Exam entry closes (12:00 midday UK)" },
-        { date: "2026-10-23", label: "Mitigating circumstances applications close" },
-      ],
-      results: { core: "2026-12-08", advanced: "2026-12-10" },
-      papers: {
-        "2026-09-14": ["CM1A", "CP1 paper 1"],
-        "2026-09-15": ["CS2A", "CP1 paper 2", "SP2"],
-        "2026-09-16": ["CM1B", "SA1", "SA2", "SA3", "SA4", "SA7"],
-        "2026-09-17": ["CS2B", "CP2 paper 1", "SP1", "SP4"],
-        "2026-09-18": ["CS1A", "CP2 paper 2", "SP9"],
-        "2026-09-22": ["CS1B", "SP5", "SP7", "CB1"],
-        "2026-09-23": ["CM2A", "CB2", "SP8", "SP6"],
-        "2026-09-24": ["CM2B", "CP3"],
-      },
-    },
     {
       name: "April 2027",
       deadlines: [
@@ -71,6 +51,38 @@ const EXAM_DATES = {
         "2027-09-20": ["CS1A", "CP1 paper 1", "SA1", "SA2"],
         "2027-09-21": ["CM1B", "SP1", "SP2", "SP4", "SP8"],
         "2027-09-22": ["CS1B", "CP1 paper 2", "SP7", "SP9"],
+      },
+    },
+    {
+      name: "April 2028",
+      deadlines: [
+      ],
+      results: {  },
+      papers: {
+        "2028-04-19": ["CM1A", "CP1 paper 1"],
+        "2028-04-20": ["CS1A", "SP1", "SP2", "SP4", "SP8"],
+        "2028-04-21": ["CM1B", "CP1 paper 2"],
+        "2028-04-24": ["CS1B", "CP2 paper 1", "SP7", "SP9"],
+        "2028-04-25": ["CS2A", "CB2", "SP5", "SA2"],
+        "2028-04-26": ["CM2A", "CP2 paper 2", "SP6", "SA1"],
+        "2028-04-27": ["CS2B", "CP3", "SA7"],
+        "2028-04-28": ["CM2B", "CB1", "SA3", "SA4"],
+      },
+    },
+    {
+      name: "September 2028",
+      deadlines: [
+      ],
+      results: {  },
+      papers: {
+        "2028-09-11": ["CS2A", "CP2 paper 1", "SP5", "SP7"],
+        "2028-09-12": ["CM2A", "CB1", "SP6"],
+        "2028-09-13": ["CS2B", "CP2 paper 2", "SA2"],
+        "2028-09-14": ["CM2B", "CB2", "SA3", "SA4"],
+        "2028-09-15": ["CM1A", "CP3", "SA1"],
+        "2028-09-18": ["CS1A", "CP1 paper 1", "SA7"],
+        "2028-09-19": ["CM1B", "SP1", "SP2", "SP4", "SP8"],
+        "2028-09-20": ["CS1B", "CP1 paper 2", "SP9"],
       },
     },
   ],
